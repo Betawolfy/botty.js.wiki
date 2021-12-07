@@ -1,5 +1,5 @@
 # Bienvenue sur le Wiki de botty.js
 
-## sommaire:
+Ici, vous trouverez toutes les informations à propos de botty, sous forme de FAQ.
 
-> [Bak-Ban](https://github.com/betawolfy/botty.js/wiki/BAK-BAN)
+## WIP
