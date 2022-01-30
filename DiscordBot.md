@@ -1,0 +1,53 @@
+# Nous pouvons créer votre propre bot!
+
+Nous avons décidé de nous diversifier. En effet, je souhaite aller plus loin dans la création de bot. C'est pour cela que je me propose pour créer votre propre bot!
+Il y a deux offres: L'offre gratuite et l'offre payante. Deux offres, C'est tout. Avant de faire la comparaison, je souhaite prévenir: L'offre payante est UNIQUE, c'est-à-dire que vous ne payer qu'une seule fois. L'argent ne servira uniquement au fonctionnement dudit bot et de payer les développeurs.
+
+# Les offres.
+
+## Free Bot by DiscordBotty | prix: gratuit.
+
+### Bot privé et gratuit (1 seul serveur).
+> Votre bot ne peut uniquement être sur un seul serveur. Vous pouvez bien sur le changer à tout moment. 
+
+### Support normal (par Mp au créateur du bot).
+> Après installation du bot sur le serveur, le support ne se passera uniquement en mp (ou sur le serveur discord de Botty, au cas ou). 
+
+### Bot éteint la nuit (temporairement);
+> Pour le moment, cette fonctionnalité est pas voulu. Il s'agit d'un problème de notre hébergeur. Nous trouverons une solution. 
+
+### 16 commandes maximum.
+> Les commandes de type économie sont compté comme une seule commande.
+
+### 1 base de donnée.
+> Vous pouvez utiliser la base de donnée pour plusieurs commandes.
+
+### Bot entièrement fourni par DiscordBotty (token + Bot).
+> le bot est entièrement pris en charge par nous. Si vous souhaitez l'arrêt complet du bot, il faudra nous prévenir. 
+
+Page de status: https://bottybot.statuspage.io
+> Section: Free Bot by DiscordBotty
+
+***
+
+## Premium Bot by DiscordBotty | prix: 2,50€ UNE SEULE FOIS => Uniquement pour fonctionnement du bot et rémunération des dev.
+
+### Bot Public ou privé au choix.
+> Selon votre avis, le bot pourra être mis sur plusieurs serveurs. Vous pourrez aussi choisir si le code peut être public.
+
+### Support avancé (par Mp au créateur du bot, Github ou directement sur le serveur)
+> Après installation du bot sur le serveur, le support se passera en mp, sur la page Github de votre bot (si open source) ou directement sur votre serveur (si un channel prévu à été crée au préalable). 
+
+### Bot hébergé 24h/24h.
+> Le bot sera disponible jour et nuit (sauf en cas de problème ou de maintenance) 
+
+### 100 commandes maximum.
+> Les commandes de type économie sont compté comme une seule commande.
+
+### 3 base de données.
+> Chaque base de données est utilisé indépendamment 
+
+### Section Privé sur la page de status
+> votre bot sera dans uns catégorie à son nom.
+
+Page de status: https://bottybot.statuspage.io
