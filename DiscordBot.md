@@ -51,3 +51,7 @@ Page de status: https://bottybot.statuspage.io
 > votre bot sera dans uns catégorie à son nom.
 
 Page de status: https://bottybot.statuspage.io
+
+# Les paiements: 
+
+Les paiements ne se feront que par Paypal.
