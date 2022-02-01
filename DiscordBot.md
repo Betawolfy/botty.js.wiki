@@ -44,14 +44,20 @@ Page de status: https://bottybot.statuspage.io
 ### 100 commandes maximum.
 > Les commandes de type économie sont compté comme une seule commande.
 
+### Bot 100% libre ou fourni par nous.
+> Vous pouvez choisir de nous donner un token pour votre bot, ou nous le ferons nous-mêmes.
+
 ### 3 base de données.
 > Chaque base de données est utilisé indépendamment 
 
 ### Section Privé sur la page de status
 > votre bot sera dans uns catégorie à son nom.
 
+### Priorité en cas de problème
+> Si votre bot à un problème, nous essayerons en priorité de régler le problème de votre bot.
+
 Page de status: https://bottybot.statuspage.io
 
 # Les paiements: 
 
-Les paiements ne se feront que par Paypal.
+Les paiements ne se feront que par Paypal. Pour les remboursements, Je rembourse INTEGRALEMENT. J'essayerai de faire en sorte de nous avoir quand même fait confiance. Je ne garantie pas que les bases de données supplémentaires fonctionneront toujours. 
